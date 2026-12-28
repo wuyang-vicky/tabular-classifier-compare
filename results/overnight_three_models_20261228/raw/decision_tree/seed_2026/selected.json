@@ -1,0 +1,59 @@
+{
+  "model": "decision_tree",
+  "kind": "decision_tree",
+  "seed": 2026,
+  "chosen_candidate_index": 2,
+  "chosen_params": {
+    "max_depth": 6
+  },
+  "actual_parameters": {
+    "categorical_features": null,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 6,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 2026,
+    "splitter": "best"
+  },
+  "selection_metric": "f1_macro",
+  "validation_seconds_metric": {
+    "f1_macro": 0.8127900109676875,
+    "roc_auc": 0.8749050146856729,
+    "f1_positive": 0.8848392811946343,
+    "precision_positive": 0.831984769157544,
+    "recall_positive": 0.9448648648648649,
+    "true_negative": 650,
+    "false_positive": 353,
+    "false_negative": 102,
+    "true_positive": 1748
+  },
+  "training_fit_seconds": 0.06698969999888504,
+  "training_diagnostics": {},
+  "inference_repeats": 3,
+  "inference_times_seconds": [
+    0.0006640999999945052,
+    0.0006375000011757948,
+    0.0006565999992744764
+  ],
+  "inference_time_seconds": 0.0006565999992744764,
+  "test_metrics": {
+    "f1_macro": 0.8150239595795359,
+    "roc_auc": 0.8649349249548651,
+    "f1_positive": 0.886472819216182,
+    "precision_positive": 0.8327790973871734,
+    "recall_positive": 0.9475675675675675,
+    "true_negative": 651,
+    "false_positive": 352,
+    "false_negative": 97,
+    "true_positive": 1753
+  },
+  "test_size": 2853,
+  "timestamp": "2026-12-28T23:57:49+08:00"
+}

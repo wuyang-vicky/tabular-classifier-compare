@@ -1,0 +1,35 @@
+{
+  "model": "svm",
+  "kind": "svm",
+  "seed": 3407,
+  "sigma": 0.25,
+  "noise_distribution": "gaussian",
+  "noise_location": "standardized_features_after_training_scaler",
+  "noise_unit": "training_standard_deviations",
+  "noise_matrix_sha256": "3f4a00b3ae30b2bd1dae0ba4a5074a15ef06d19a0210b540640dfe40d6067ac1",
+  "test_size": 2853,
+  "perturbed_predictions_saved": false,
+  "metrics": {
+    "f1_macro": 0.7919395171547612,
+    "roc_auc": 0.8710743445339656,
+    "f1_positive": 0.8489683631361761,
+    "precision_positive": 0.8644257703081233,
+    "recall_positive": 0.8340540540540541,
+    "true_negative": 761,
+    "false_positive": 242,
+    "false_negative": 307,
+    "true_positive": 1543
+  },
+  "clean_metrics": {
+    "f1_macro": 0.8536532819008146,
+    "roc_auc": 0.9246266605588638,
+    "f1_positive": 0.9079754601226994,
+    "precision_positive": 0.8612997090203686,
+    "recall_positive": 0.96,
+    "true_negative": 717,
+    "false_positive": 286,
+    "false_negative": 74,
+    "true_positive": 1776
+  },
+  "timestamp": "2026-12-28T23:59:20+08:00"
+}

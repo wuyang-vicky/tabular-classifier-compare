@@ -1,0 +1,35 @@
+{
+  "model": "bp_mlp",
+  "kind": "bp_mlp",
+  "seed": 2026,
+  "sigma": 0.1,
+  "noise_distribution": "gaussian",
+  "noise_location": "standardized_features_after_training_scaler",
+  "noise_unit": "training_standard_deviations",
+  "noise_matrix_sha256": "6ad4ce55276da2dc3858d3bfacb58b3b35a95663f64ab1c7f380551d15134d4b",
+  "test_size": 2853,
+  "perturbed_predictions_saved": false,
+  "metrics": {
+    "f1_macro": 0.8384923326153375,
+    "roc_auc": 0.9157780711918301,
+    "f1_positive": 0.8961776859504132,
+    "precision_positive": 0.8580613254203758,
+    "recall_positive": 0.9378378378378378,
+    "true_negative": 716,
+    "false_positive": 287,
+    "false_negative": 115,
+    "true_positive": 1735
+  },
+  "clean_metrics": {
+    "f1_macro": 0.8437568455640745,
+    "roc_auc": 0.9221869526555468,
+    "f1_positive": 0.9,
+    "precision_positive": 0.8600985221674877,
+    "recall_positive": 0.9437837837837838,
+    "true_negative": 719,
+    "false_positive": 284,
+    "false_negative": 104,
+    "true_positive": 1746
+  },
+  "timestamp": "2026-12-28T23:58:41+08:00"
+}

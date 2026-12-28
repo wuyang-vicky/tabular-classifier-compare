@@ -1,0 +1,51 @@
+{
+  "model": "svm",
+  "kind": "svm",
+  "seed": 3407,
+  "candidate_index": 2,
+  "params": {
+    "C": 1.0,
+    "gamma": "scale"
+  },
+  "started_at": "2026-12-28T23:58:53+08:00",
+  "actual_parameters": {
+    "C": 1.0,
+    "break_ties": false,
+    "cache_size": 500.0,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": "deprecated",
+    "random_state": 3407,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "status": "ok",
+  "fit_seconds": 2.548717800000304,
+  "validation_metrics": {
+    "f1_macro": 0.8437579207290569,
+    "roc_auc": 0.9163746598043707,
+    "f1_positive": 0.9028484231943031,
+    "precision_positive": 0.8525456292026897,
+    "recall_positive": 0.9594594594594594,
+    "true_negative": 696,
+    "false_positive": 307,
+    "false_negative": 75,
+    "true_positive": 1775
+  },
+  "training_diagnostics": {
+    "n_iter_": [
+      5482
+    ],
+    "n_support_": [
+      2408,
+      2364
+    ]
+  },
+  "finished_at": "2026-12-28T23:58:58+08:00"
+}

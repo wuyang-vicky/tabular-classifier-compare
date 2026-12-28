@@ -1,0 +1,56 @@
+{
+  "model": "bp_mlp",
+  "kind": "bp_mlp",
+  "seed": 2026,
+  "candidate_index": 4,
+  "params": {
+    "hidden_size": 64,
+    "alpha": 0.01
+  },
+  "started_at": "2026-12-28T23:58:38+08:00",
+  "actual_parameters": {
+    "activation": "relu",
+    "alpha": 0.01,
+    "batch_size": 64,
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": true,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      64
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "max_fun": 15000,
+    "max_iter": 300,
+    "momentum": 0.9,
+    "n_iter_no_change": 10,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": 2026,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "status": "ok",
+  "fit_seconds": 1.2182577999992645,
+  "validation_metrics": {
+    "f1_macro": 0.8341823325459361,
+    "roc_auc": 0.9083969712484171,
+    "f1_positive": 0.8952088137330259,
+    "precision_positive": 0.8509498295177789,
+    "recall_positive": 0.9443243243243243,
+    "true_negative": 697,
+    "false_positive": 306,
+    "false_negative": 103,
+    "true_positive": 1747
+  },
+  "training_diagnostics": {
+    "n_iter_": 21,
+    "best_validation_score_": 0.8708708708708709
+  },
+  "finished_at": "2026-12-28T23:58:39+08:00"
+}

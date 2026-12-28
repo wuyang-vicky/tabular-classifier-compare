@@ -1,0 +1,41 @@
+# Python and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments and tools
+.venv/
+.pytest_cache/
+.pytest_tmp/
+pytest-of-*/
+.ruff_cache/
+.matplotlib-cache/
+tabular_compare_mplconfig/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+pip-*/
+matplotlib-*/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data and generated artifacts
+data/raw/
+data/processed/
+data/external/
+artifacts/
+*.joblib
+*.pt
+*.pth
+*.ckpt
+
+# Notebook checkpoints and OS files
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

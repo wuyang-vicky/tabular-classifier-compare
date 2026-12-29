@@ -1,0 +1,46 @@
+{
+  "model": "knn",
+  "kind": "knn",
+  "seed": 3407,
+  "chosen_candidate_index": 2,
+  "chosen_params": {
+    "n_neighbors": 7
+  },
+  "actual_parameters": {
+    "n_neighbors": 7
+  },
+  "selection_metric": "f1_macro",
+  "validation_seconds_metric": {
+    "f1_macro": 0.8067847313769014,
+    "roc_auc": 0.8870227156368732,
+    "f1_positive": 0.8836509528585758,
+    "precision_positive": 0.8241347053320861,
+    "recall_positive": 0.9524324324324325,
+    "true_negative": 627,
+    "false_positive": 376,
+    "false_negative": 88,
+    "true_positive": 1762
+  },
+  "training_fit_seconds": 0.012207800000396674,
+  "training_diagnostics": {},
+  "inference_repeats": 3,
+  "inference_times_seconds": [
+    14.121853100000408,
+    14.136936899999455,
+    12.7341219000009
+  ],
+  "inference_time_seconds": 14.121853100000408,
+  "test_metrics": {
+    "f1_macro": 0.8058368455753553,
+    "roc_auc": 0.8835294117647059,
+    "f1_positive": 0.8809704321455648,
+    "precision_positive": 0.8272425249169435,
+    "recall_positive": 0.9421621621621622,
+    "true_negative": 639,
+    "false_positive": 364,
+    "false_negative": 107,
+    "true_positive": 1743
+  },
+  "test_size": 2853,
+  "timestamp": "2026-12-29T14:15:43+08:00"
+}

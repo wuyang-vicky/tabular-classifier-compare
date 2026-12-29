@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-29T13:53:54+08:00",
+  "platform": "Windows-10-10.0.18363-SP0",
+  "python": "3.15.1",
+  "python_executable": "H:\\人工智能\\AI课程项目_可携交付包_20261229\\02_项目仓库_tabular-classifier-compare\\.venv\\Scripts\\python.exe",
+  "cpu_logical_count": 4,
+  "cpu_physical_count": 4,
+  "cpu_model": "AMD64 Family 21 Model 101 Stepping 1, AuthenticAMD",
+  "memory_total_bytes": 7966035968,
+  "packages": {
+    "numpy": "2.6.0",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.5",
+    "psutil": "7.2.2",
+    "pytest": "9.2.0",
+    "ruff": "0.17.8"
+  },
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONHASHSEED": null
+  },
+  "configured_threads": 1,
+  "device": "cpu",
+  "git_commit": null,
+  "sklearn_version_runtime": "1.10.0",
+  "run_timezone": "中国标准时间"
+}

@@ -1,0 +1,41 @@
+{
+  "model": "decision_tree",
+  "kind": "decision_tree",
+  "seed": 3407,
+  "candidate_index": 0,
+  "params": {
+    "max_depth": 2
+  },
+  "started_at": "2026-12-29T14:12:17+08:00",
+  "actual_parameters": {
+    "categorical_features": null,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 2,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 3407,
+    "splitter": "best"
+  },
+  "status": "ok",
+  "fit_seconds": 0.07680530000016006,
+  "validation_metrics": {
+    "f1_macro": 0.7317393555883951,
+    "roc_auc": 0.8011468297809274,
+    "f1_positive": 0.8552915766738661,
+    "precision_positive": 0.7690979715148899,
+    "recall_positive": 0.9632432432432433,
+    "true_negative": 468,
+    "false_positive": 535,
+    "false_negative": 68,
+    "true_positive": 1782
+  },
+  "training_diagnostics": {},
+  "finished_at": "2026-12-29T14:12:17+08:00"
+}

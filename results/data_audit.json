@@ -1,0 +1,105 @@
+{
+  "dataset": "magic_gamma_telescope",
+  "uci_id": 159,
+  "source_page": "https://archive.ics.uci.edu/dataset/159/magic+gamma+telescope",
+  "doi": "10.24432/C52C8B",
+  "license": "CC BY 4.0",
+  "archive_sha256": "252e0a78333c108d0ea54537b61154aa781e95a15675e65ddf9b76993617191d",
+  "data_sha256": "e9314b7ebd4b4b59a3b3d65f7316663963777b16a46786877651dbbaa640b36a",
+  "archive_size_bytes": 646639,
+  "rows": 19020,
+  "feature_count": 10,
+  "feature_names": [
+    "fLength",
+    "fWidth",
+    "fSize",
+    "fConc",
+    "fConc1",
+    "fAsym",
+    "fM3Long",
+    "fM3Trans",
+    "fAlpha",
+    "fDist"
+  ],
+  "class_counts": {
+    "g": 12332,
+    "h": 6688
+  },
+  "missing_values_total": 0,
+  "duplicate_feature_rows": 115,
+  "duplicate_feature_groups": 115,
+  "rows_in_duplicate_feature_groups": 230,
+  "duplicate_feature_groups_with_conflicting_labels": 0,
+  "checks": {
+    "row_count": true,
+    "feature_count": true,
+    "positive_count_gamma": true,
+    "negative_count_hadron": true,
+    "no_missing_values": true,
+    "only_declared_labels": true,
+    "all_features_finite": true
+  },
+  "passed": true,
+  "feature_descriptive_stats": {
+    "fLength": {
+      "min": 4.2835,
+      "max": 334.177,
+      "mean": 53.25015392744479,
+      "std": 42.363741235867906
+    },
+    "fWidth": {
+      "min": 0.0,
+      "max": 256.382,
+      "mean": 22.180966219768667,
+      "std": 18.34557400605373
+    },
+    "fSize": {
+      "min": 1.9413,
+      "max": 5.3233,
+      "mean": 2.825016961093586,
+      "std": 0.47258622479707024
+    },
+    "fConc": {
+      "min": 0.0131,
+      "max": 0.893,
+      "mean": 0.38032707150368034,
+      "std": 0.18280834134452342
+    },
+    "fConc1": {
+      "min": 0.0003,
+      "max": 0.6752,
+      "mean": 0.21465713459516297,
+      "std": 0.11050789374287528
+    },
+    "fAsym": {
+      "min": -457.9161,
+      "max": 575.2407,
+      "mean": -4.331745157728706,
+      "std": 59.20450554832693
+    },
+    "fM3Long": {
+      "min": -331.78,
+      "max": 238.321,
+      "mean": 10.545544815983176,
+      "std": 50.99877729915448
+    },
+    "fM3Trans": {
+      "min": -205.8947,
+      "max": 179.851,
+      "mean": 0.2497259568874869,
+      "std": 20.82689142586352
+    },
+    "fAlpha": {
+      "min": 0.0,
+      "max": 90.0,
+      "mean": 27.645706677181913,
+      "std": 26.102934286288182
+    },
+    "fDist": {
+      "min": 1.2826,
+      "max": 495.561,
+      "mean": 193.81802646687697,
+      "std": 74.72982237929772
+    }
+  }
+}

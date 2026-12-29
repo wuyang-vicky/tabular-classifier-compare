@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tabular-classifier-compare"
+version = "0.1.0"
+description = "Reproducible CPU comparison of tree, KNN, SVM and BP-MLP on UCI MAGIC."
+readme = "README.md"
+requires-python = ">=3.11,<3.16"
+license = { text = "MIT" }
+authors = [{ name = "Course Project Contributors" }]
+dependencies = [
+  "numpy>=1.26,<4",
+  "pandas>=2.2,<4",
+  "scikit-learn>=1.5,<3",
+  "matplotlib>=3.8,<5",
+  "PyYAML>=6.0,<7",
+  "psutil>=5.9,<8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<10",
+  "pytest-cov>=5,<8",
+  "ruff>=0.8,<1",
+]
+
+[project.scripts]
+tabular-compare = "tabular_compare.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --strict-config"
+testpaths = ["tests"]
+markers = [
+  "knn_contract: checks for the KNN core; skipped while the stub is unfinished",
+]
+
+[tool.coverage.run]
+source = ["tabular_compare"]
+branch = true

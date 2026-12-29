@@ -1,0 +1,69 @@
+{
+  "model": "svm",
+  "kind": "svm",
+  "seed": 3407,
+  "chosen_candidate_index": 4,
+  "chosen_params": {
+    "C": 10.0,
+    "gamma": "scale"
+  },
+  "actual_parameters": {
+    "C": 10.0,
+    "break_ties": false,
+    "cache_size": 500.0,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": "deprecated",
+    "random_state": 3407,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "selection_metric": "f1_macro",
+  "validation_seconds_metric": {
+    "f1_macro": 0.8510340045993803,
+    "roc_auc": 0.9208089245776185,
+    "f1_positive": 0.9065372829417774,
+    "precision_positive": 0.8591481122942884,
+    "recall_positive": 0.9594594594594594,
+    "true_negative": 712,
+    "false_positive": 291,
+    "false_negative": 75,
+    "true_positive": 1775
+  },
+  "training_fit_seconds": 13.106100200000583,
+  "training_diagnostics": {
+    "n_iter_": [
+      24201
+    ],
+    "n_support_": [
+      2099,
+      2129
+    ]
+  },
+  "inference_repeats": 3,
+  "inference_times_seconds": [
+    2.8506858000000648,
+    2.9795789999998306,
+    2.8703583000005892
+  ],
+  "inference_time_seconds": 2.8703583000005892,
+  "test_metrics": {
+    "f1_macro": 0.8536532819008146,
+    "roc_auc": 0.9246266605588638,
+    "f1_positive": 0.9079754601226994,
+    "precision_positive": 0.8612997090203686,
+    "recall_positive": 0.96,
+    "true_negative": 717,
+    "false_positive": 286,
+    "false_negative": 74,
+    "true_positive": 1776
+  },
+  "test_size": 2853,
+  "timestamp": "2026-12-29T14:19:21+08:00"
+}

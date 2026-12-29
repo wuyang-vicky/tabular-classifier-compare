@@ -1,0 +1,35 @@
+{
+  "model": "knn",
+  "kind": "knn",
+  "seed": 2026,
+  "sigma": 0.25,
+  "noise_distribution": "gaussian",
+  "noise_location": "standardized_features_after_training_scaler",
+  "noise_unit": "training_standard_deviations",
+  "noise_matrix_sha256": "81ca1c48d50838bc751ee3cf04bdab1e7669349494d4ae16c568aca584a26373",
+  "test_size": 2853,
+  "perturbed_predictions_saved": false,
+  "metrics": {
+    "f1_macro": 0.795677631783307,
+    "roc_auc": 0.871060871439735,
+    "f1_positive": 0.8736681887366818,
+    "precision_positive": 0.8231357552581262,
+    "recall_positive": 0.9308108108108109,
+    "true_negative": 633,
+    "false_positive": 370,
+    "false_negative": 128,
+    "true_positive": 1722
+  },
+  "clean_metrics": {
+    "f1_macro": 0.807292003171713,
+    "roc_auc": 0.890318234485732,
+    "f1_positive": 0.8851722416375437,
+    "precision_positive": 0.8223562152133581,
+    "recall_positive": 0.9583783783783784,
+    "true_negative": 620,
+    "false_positive": 383,
+    "false_negative": 77,
+    "true_positive": 1773
+  },
+  "timestamp": "2026-12-29T14:08:36+08:00"
+}

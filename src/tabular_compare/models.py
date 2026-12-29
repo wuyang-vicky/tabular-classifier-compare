@@ -13,11 +13,11 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
 from sklearn.tree import DecisionTreeClassifier
 
-from tabular_compare.knn import StudentKNN
+from tabular_compare.knn import KNN
 
 MODEL_LABELS = {
     "decision_tree": "Decision Tree",
-    "knn": "Student KNN",
+    "knn": "KNN",
     "svm": "SVM (RBF)",
     "bp_mlp": "BP-MLP",
 }
@@ -42,8 +42,8 @@ def build_estimator(
             max_depth=params["max_depth"],
             random_state=seed,
         )
-    if kind == "student_knn":
-        return StudentKNN(n_neighbors=int(params["n_neighbors"]))
+    if kind == "knn":
+        return KNN(n_neighbors=int(params["n_neighbors"]))
     if kind == "svm":
         if bool(fixed.get("probability", False)):
             raise ValueError(

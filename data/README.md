@@ -1,8 +1,7 @@
 # 数据说明
 
 本项目只使用 UCI Machine Learning Repository 公开的 **MAGIC Gamma Telescope**
-表格数据，不提交、不转售原始数据副本；数据由脚本从官方归档下载到被
-`.gitignore` 排除的 `data/raw/`。
+表格数据，不提交、不转售原始数据副本；数据由脚本从官方归档下载到 `data/raw/`。
 
 ## 来源与版本
 

@@ -35,7 +35,7 @@
 在仓库根目录：
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest tests/student -q
+.\.venv\Scripts\python.exe -m pytest tests/knn -q
 ```
 
 在核心仍是占位时，测试会明确 **skipped**；这不是通过完成。实现后全部测试应
@@ -47,8 +47,8 @@
 完成后先用真实 `configs/main.yaml` 运行一次完整实验（不要使用 `--models` 子集）：
 
 ```powershell
-python -m tabular_compare run --config configs/main.yaml --run-name final_all_models
-python -m tabular_compare summarize --run-dir results/final_all_models
+python -m tabular_compare run --config configs/main.yaml --run-name final_data
+python -m tabular_compare summarize --run-dir results/final_data
 ```
 
 只有 `manifest.json` 的状态为 `complete` 且无失败方法，才进入最终报告结论。

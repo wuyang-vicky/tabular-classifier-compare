@@ -3,13 +3,13 @@ from __future__ import annotations
 from pathlib import Path
 
 import numpy as np
-import pytest
+from sklearn.base import BaseEstimator, ClassifierMixin, clone
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
 from sklearn.tree import DecisionTreeClassifier
 
 from tabular_compare.config import load_config
-from tabular_compare.knn import StudentKNN
+from tabular_compare.knn import KNN
 from tabular_compare.models import (
     build_estimator,
     build_pipeline,
@@ -54,6 +54,16 @@ def test_pipeline_uses_scaler_and_returns_positive_score() -> None:
     assert np.isfinite(scores).all()
 
 
-def test_student_knn_stub_clearly_refuses_ai_implementation() -> None:
-    with pytest.raises(NotImplementedError, match="student must implement"):
-        StudentKNN(n_neighbors=3).fit(np.zeros((4, 2)), np.array([0, 0, 1, 1]))
+def test_knn_preserves_sklearn_base_and_fits_on_small_data() -> None:
+    model = KNN(n_neighbors=3)
+    assert isinstance(model, BaseEstimator)
+    assert isinstance(model, ClassifierMixin)
+    assert clone(model).get_params() == {"n_neighbors": 3}
+
+    features = np.array([[-2.0, 0.0], [-1.0, 0.0], [1.0, 0.0], [2.0, 0.0]])
+    labels = np.array([0, 0, 1, 1])
+    assert model.fit(features, labels) is model
+    assert model.predict(features).tolist() == [0, 0, 1, 1]
+    proba = model.predict_proba(features)
+    assert proba.shape == (4, 2)
+    assert np.allclose(proba.sum(axis=1), 1.0)

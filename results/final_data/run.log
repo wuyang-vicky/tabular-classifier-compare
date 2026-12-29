@@ -1,0 +1,126 @@
+2026-12-29 13:53:54,867 INFO tabular_compare.experiments Starting run=final_all_models scope=final models=['decision_tree', 'knn', 'svm', 'bp_mlp']
+2026-12-29 13:55:19,868 INFO tabular_compare.experiments Starting run=final_all_models scope=final models=['decision_tree', 'knn', 'svm', 'bp_mlp']
+2026-12-29 13:55:20,325 INFO tabular_compare.experiments Seed 42 split sizes: train=13314 validation=2853 test=2853
+2026-12-29 13:55:20,443 INFO tabular_compare.experiments Fitting decision_tree seed=42 candidate=0 params={'max_depth': 2}
+2026-12-29 13:55:20,644 INFO tabular_compare.experiments Fitting decision_tree seed=42 candidate=1 params={'max_depth': 4}
+2026-12-29 13:55:20,890 INFO tabular_compare.experiments Fitting decision_tree seed=42 candidate=2 params={'max_depth': 6}
+2026-12-29 13:55:21,194 INFO tabular_compare.experiments Fitting decision_tree seed=42 candidate=3 params={'max_depth': 8}
+2026-12-29 13:55:21,544 INFO tabular_compare.experiments Fitting decision_tree seed=42 candidate=4 params={'max_depth': 10}
+2026-12-29 13:55:21,936 INFO tabular_compare.experiments Fitting decision_tree seed=42 candidate=5 params={'max_depth': None}
+2026-12-29 13:55:22,462 INFO tabular_compare.experiments Selected decision_tree seed=42 candidate=4 validation_f1_macro=0.820918
+2026-12-29 13:55:22,719 INFO tabular_compare.experiments Noise evaluation decision_tree seed=42 sigma=0.10
+2026-12-29 13:55:22,958 INFO tabular_compare.experiments Noise evaluation decision_tree seed=42 sigma=0.25
+2026-12-29 13:55:23,071 INFO tabular_compare.experiments Noise evaluation decision_tree seed=42 sigma=0.50
+2026-12-29 13:55:23,409 INFO tabular_compare.experiments Fitting knn seed=42 candidate=0 params={'n_neighbors': 15}
+2026-12-29 13:55:53,899 INFO tabular_compare.experiments Fitting knn seed=42 candidate=1 params={'n_neighbors': 11}
+2026-12-29 13:56:20,029 INFO tabular_compare.experiments Fitting knn seed=42 candidate=2 params={'n_neighbors': 7}
+2026-12-29 13:56:45,046 INFO tabular_compare.experiments Fitting knn seed=42 candidate=3 params={'n_neighbors': 5}
+2026-12-29 13:57:11,605 INFO tabular_compare.experiments Fitting knn seed=42 candidate=4 params={'n_neighbors': 3}
+2026-12-29 13:57:40,039 INFO tabular_compare.experiments Fitting knn seed=42 candidate=5 params={'n_neighbors': 1}
+2026-12-29 13:58:09,084 INFO tabular_compare.experiments Selected knn seed=42 candidate=0 validation_f1_macro=0.808497
+2026-12-29 13:59:07,222 INFO tabular_compare.experiments Noise evaluation knn seed=42 sigma=0.10
+2026-12-29 13:59:37,860 INFO tabular_compare.experiments Noise evaluation knn seed=42 sigma=0.25
+2026-12-29 14:00:05,632 INFO tabular_compare.experiments Noise evaluation knn seed=42 sigma=0.50
+2026-12-29 14:00:34,998 INFO tabular_compare.experiments Fitting svm seed=42 candidate=0 params={'C': 0.1, 'gamma': 'scale'}
+2026-12-29 14:00:56,436 INFO tabular_compare.experiments Fitting svm seed=42 candidate=1 params={'C': 0.1, 'gamma': 0.01}
+2026-12-29 14:01:22,149 INFO tabular_compare.experiments Fitting svm seed=42 candidate=2 params={'C': 1.0, 'gamma': 'scale'}
+2026-12-29 14:01:38,429 INFO tabular_compare.experiments Fitting svm seed=42 candidate=3 params={'C': 1.0, 'gamma': 0.01}
+2026-12-29 14:01:58,668 INFO tabular_compare.experiments Fitting svm seed=42 candidate=4 params={'C': 10.0, 'gamma': 'scale'}
+2026-12-29 14:02:18,281 INFO tabular_compare.experiments Fitting svm seed=42 candidate=5 params={'C': 10.0, 'gamma': 0.01}
+2026-12-29 14:02:38,377 INFO tabular_compare.experiments Selected svm seed=42 candidate=4 validation_f1_macro=0.851924
+2026-12-29 14:02:50,103 INFO tabular_compare.experiments Noise evaluation svm seed=42 sigma=0.10
+2026-12-29 14:02:57,997 INFO tabular_compare.experiments Noise evaluation svm seed=42 sigma=0.25
+2026-12-29 14:03:06,225 INFO tabular_compare.experiments Noise evaluation svm seed=42 sigma=0.50
+2026-12-29 14:03:13,820 INFO tabular_compare.experiments Fitting bp_mlp seed=42 candidate=0 params={'hidden_size': 32, 'alpha': 1.0}
+2026-12-29 14:03:19,939 INFO tabular_compare.experiments Fitting bp_mlp seed=42 candidate=1 params={'hidden_size': 32, 'alpha': 0.01}
+2026-12-29 14:03:27,534 INFO tabular_compare.experiments Fitting bp_mlp seed=42 candidate=2 params={'hidden_size': 32, 'alpha': 0.0001}
+2026-12-29 14:03:35,416 INFO tabular_compare.experiments Fitting bp_mlp seed=42 candidate=3 params={'hidden_size': 64, 'alpha': 1.0}
+2026-12-29 14:03:44,351 INFO tabular_compare.experiments Fitting bp_mlp seed=42 candidate=4 params={'hidden_size': 64, 'alpha': 0.01}
+2026-12-29 14:03:57,099 INFO tabular_compare.experiments Fitting bp_mlp seed=42 candidate=5 params={'hidden_size': 64, 'alpha': 0.0001}
+2026-12-29 14:04:10,022 INFO tabular_compare.experiments Selected bp_mlp seed=42 candidate=5 validation_f1_macro=0.851575
+2026-12-29 14:04:10,226 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=42 sigma=0.10
+2026-12-29 14:04:10,473 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=42 sigma=0.25
+2026-12-29 14:04:10,605 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=42 sigma=0.50
+2026-12-29 14:04:11,057 INFO tabular_compare.experiments Seed 2026 split sizes: train=13314 validation=2853 test=2853
+2026-12-29 14:04:11,114 INFO tabular_compare.experiments Fitting decision_tree seed=2026 candidate=0 params={'max_depth': 2}
+2026-12-29 14:04:11,323 INFO tabular_compare.experiments Fitting decision_tree seed=2026 candidate=1 params={'max_depth': 4}
+2026-12-29 14:04:11,590 INFO tabular_compare.experiments Fitting decision_tree seed=2026 candidate=2 params={'max_depth': 6}
+2026-12-29 14:04:11,915 INFO tabular_compare.experiments Fitting decision_tree seed=2026 candidate=3 params={'max_depth': 8}
+2026-12-29 14:04:12,288 INFO tabular_compare.experiments Fitting decision_tree seed=2026 candidate=4 params={'max_depth': 10}
+2026-12-29 14:04:12,705 INFO tabular_compare.experiments Fitting decision_tree seed=2026 candidate=5 params={'max_depth': None}
+2026-12-29 14:04:13,288 INFO tabular_compare.experiments Selected decision_tree seed=2026 candidate=2 validation_f1_macro=0.812790
+2026-12-29 14:04:13,515 INFO tabular_compare.experiments Noise evaluation decision_tree seed=2026 sigma=0.10
+2026-12-29 14:04:13,717 INFO tabular_compare.experiments Noise evaluation decision_tree seed=2026 sigma=0.25
+2026-12-29 14:04:13,857 INFO tabular_compare.experiments Noise evaluation decision_tree seed=2026 sigma=0.50
+2026-12-29 14:04:14,172 INFO tabular_compare.experiments Fitting knn seed=2026 candidate=0 params={'n_neighbors': 15}
+2026-12-29 14:04:48,222 INFO tabular_compare.experiments Fitting knn seed=2026 candidate=1 params={'n_neighbors': 11}
+2026-12-29 14:05:16,118 INFO tabular_compare.experiments Fitting knn seed=2026 candidate=2 params={'n_neighbors': 7}
+2026-12-29 14:05:41,562 INFO tabular_compare.experiments Fitting knn seed=2026 candidate=3 params={'n_neighbors': 5}
+2026-12-29 14:06:07,103 INFO tabular_compare.experiments Fitting knn seed=2026 candidate=4 params={'n_neighbors': 3}
+2026-12-29 14:06:30,526 INFO tabular_compare.experiments Fitting knn seed=2026 candidate=5 params={'n_neighbors': 1}
+2026-12-29 14:07:00,562 INFO tabular_compare.experiments Selected knn seed=2026 candidate=1 validation_f1_macro=0.802578
+2026-12-29 14:07:47,168 INFO tabular_compare.experiments Noise evaluation knn seed=2026 sigma=0.10
+2026-12-29 14:08:10,995 INFO tabular_compare.experiments Noise evaluation knn seed=2026 sigma=0.25
+2026-12-29 14:08:36,403 INFO tabular_compare.experiments Noise evaluation knn seed=2026 sigma=0.50
+2026-12-29 14:08:59,788 INFO tabular_compare.experiments Fitting svm seed=2026 candidate=0 params={'C': 0.1, 'gamma': 'scale'}
+2026-12-29 14:09:19,154 INFO tabular_compare.experiments Fitting svm seed=2026 candidate=1 params={'C': 0.1, 'gamma': 0.01}
+2026-12-29 14:09:46,011 INFO tabular_compare.experiments Fitting svm seed=2026 candidate=2 params={'C': 1.0, 'gamma': 'scale'}
+2026-12-29 14:10:06,395 INFO tabular_compare.experiments Fitting svm seed=2026 candidate=3 params={'C': 1.0, 'gamma': 0.01}
+2026-12-29 14:10:24,380 INFO tabular_compare.experiments Fitting svm seed=2026 candidate=4 params={'C': 10.0, 'gamma': 'scale'}
+2026-12-29 14:10:42,971 INFO tabular_compare.experiments Fitting svm seed=2026 candidate=5 params={'C': 10.0, 'gamma': 0.01}
+2026-12-29 14:11:02,412 INFO tabular_compare.experiments Selected svm seed=2026 candidate=4 validation_f1_macro=0.844283
+2026-12-29 14:11:14,101 INFO tabular_compare.experiments Noise evaluation svm seed=2026 sigma=0.10
+2026-12-29 14:11:20,551 INFO tabular_compare.experiments Noise evaluation svm seed=2026 sigma=0.25
+2026-12-29 14:11:26,322 INFO tabular_compare.experiments Noise evaluation svm seed=2026 sigma=0.50
+2026-12-29 14:11:32,155 INFO tabular_compare.experiments Fitting bp_mlp seed=2026 candidate=0 params={'hidden_size': 32, 'alpha': 1.0}
+2026-12-29 14:11:38,051 INFO tabular_compare.experiments Fitting bp_mlp seed=2026 candidate=1 params={'hidden_size': 32, 'alpha': 0.01}
+2026-12-29 14:11:49,745 INFO tabular_compare.experiments Fitting bp_mlp seed=2026 candidate=2 params={'hidden_size': 32, 'alpha': 0.0001}
+2026-12-29 14:11:58,413 INFO tabular_compare.experiments Fitting bp_mlp seed=2026 candidate=3 params={'hidden_size': 64, 'alpha': 1.0}
+2026-12-29 14:12:06,396 INFO tabular_compare.experiments Fitting bp_mlp seed=2026 candidate=4 params={'hidden_size': 64, 'alpha': 0.01}
+2026-12-29 14:12:10,629 INFO tabular_compare.experiments Fitting bp_mlp seed=2026 candidate=5 params={'hidden_size': 64, 'alpha': 0.0001}
+2026-12-29 14:12:16,273 INFO tabular_compare.experiments Selected bp_mlp seed=2026 candidate=1 validation_f1_macro=0.848381
+2026-12-29 14:12:16,470 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=2026 sigma=0.10
+2026-12-29 14:12:16,653 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=2026 sigma=0.25
+2026-12-29 14:12:16,763 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=2026 sigma=0.50
+2026-12-29 14:12:17,203 INFO tabular_compare.experiments Seed 3407 split sizes: train=13314 validation=2853 test=2853
+2026-12-29 14:12:17,268 INFO tabular_compare.experiments Fitting decision_tree seed=3407 candidate=0 params={'max_depth': 2}
+2026-12-29 14:12:17,465 INFO tabular_compare.experiments Fitting decision_tree seed=3407 candidate=1 params={'max_depth': 4}
+2026-12-29 14:12:17,731 INFO tabular_compare.experiments Fitting decision_tree seed=3407 candidate=2 params={'max_depth': 6}
+2026-12-29 14:12:18,044 INFO tabular_compare.experiments Fitting decision_tree seed=3407 candidate=3 params={'max_depth': 8}
+2026-12-29 14:12:18,404 INFO tabular_compare.experiments Fitting decision_tree seed=3407 candidate=4 params={'max_depth': 10}
+2026-12-29 14:12:18,790 INFO tabular_compare.experiments Fitting decision_tree seed=3407 candidate=5 params={'max_depth': None}
+2026-12-29 14:12:19,380 INFO tabular_compare.experiments Selected decision_tree seed=3407 candidate=3 validation_f1_macro=0.823536
+2026-12-29 14:12:19,598 INFO tabular_compare.experiments Noise evaluation decision_tree seed=3407 sigma=0.10
+2026-12-29 14:12:19,804 INFO tabular_compare.experiments Noise evaluation decision_tree seed=3407 sigma=0.25
+2026-12-29 14:12:19,919 INFO tabular_compare.experiments Noise evaluation decision_tree seed=3407 sigma=0.50
+2026-12-29 14:12:20,200 INFO tabular_compare.experiments Fitting knn seed=3407 candidate=0 params={'n_neighbors': 15}
+2026-12-29 14:12:47,119 INFO tabular_compare.experiments Fitting knn seed=3407 candidate=1 params={'n_neighbors': 11}
+2026-12-29 14:13:12,941 INFO tabular_compare.experiments Fitting knn seed=3407 candidate=2 params={'n_neighbors': 7}
+2026-12-29 14:13:36,140 INFO tabular_compare.experiments Fitting knn seed=3407 candidate=3 params={'n_neighbors': 5}
+2026-12-29 14:13:59,058 INFO tabular_compare.experiments Fitting knn seed=3407 candidate=4 params={'n_neighbors': 3}
+2026-12-29 14:14:24,521 INFO tabular_compare.experiments Fitting knn seed=3407 candidate=5 params={'n_neighbors': 1}
+2026-12-29 14:14:49,639 INFO tabular_compare.experiments Selected knn seed=3407 candidate=2 validation_f1_macro=0.806785
+2026-12-29 14:15:43,416 INFO tabular_compare.experiments Noise evaluation knn seed=3407 sigma=0.10
+2026-12-29 14:16:11,456 INFO tabular_compare.experiments Noise evaluation knn seed=3407 sigma=0.25
+2026-12-29 14:16:36,714 INFO tabular_compare.experiments Noise evaluation knn seed=3407 sigma=0.50
+2026-12-29 14:17:06,893 INFO tabular_compare.experiments Fitting svm seed=3407 candidate=0 params={'C': 0.1, 'gamma': 'scale'}
+2026-12-29 14:17:26,848 INFO tabular_compare.experiments Fitting svm seed=3407 candidate=1 params={'C': 0.1, 'gamma': 0.01}
+2026-12-29 14:17:54,312 INFO tabular_compare.experiments Fitting svm seed=3407 candidate=2 params={'C': 1.0, 'gamma': 'scale'}
+2026-12-29 14:18:09,755 INFO tabular_compare.experiments Fitting svm seed=3407 candidate=3 params={'C': 1.0, 'gamma': 0.01}
+2026-12-29 14:18:31,148 INFO tabular_compare.experiments Fitting svm seed=3407 candidate=4 params={'C': 10.0, 'gamma': 'scale'}
+2026-12-29 14:18:52,505 INFO tabular_compare.experiments Fitting svm seed=3407 candidate=5 params={'C': 10.0, 'gamma': 0.01}
+2026-12-29 14:19:10,567 INFO tabular_compare.experiments Selected svm seed=3407 candidate=4 validation_f1_macro=0.851034
+2026-12-29 14:19:22,106 INFO tabular_compare.experiments Noise evaluation svm seed=3407 sigma=0.10
+2026-12-29 14:19:29,683 INFO tabular_compare.experiments Noise evaluation svm seed=3407 sigma=0.25
+2026-12-29 14:19:35,201 INFO tabular_compare.experiments Noise evaluation svm seed=3407 sigma=0.50
+2026-12-29 14:19:42,174 INFO tabular_compare.experiments Fitting bp_mlp seed=3407 candidate=0 params={'hidden_size': 32, 'alpha': 1.0}
+2026-12-29 14:19:47,469 INFO tabular_compare.experiments Fitting bp_mlp seed=3407 candidate=1 params={'hidden_size': 32, 'alpha': 0.01}
+2026-12-29 14:19:51,455 INFO tabular_compare.experiments Fitting bp_mlp seed=3407 candidate=2 params={'hidden_size': 32, 'alpha': 0.0001}
+2026-12-29 14:19:58,370 INFO tabular_compare.experiments Fitting bp_mlp seed=3407 candidate=3 params={'hidden_size': 64, 'alpha': 1.0}
+2026-12-29 14:20:04,704 INFO tabular_compare.experiments Fitting bp_mlp seed=3407 candidate=4 params={'hidden_size': 64, 'alpha': 0.01}
+2026-12-29 14:20:10,208 INFO tabular_compare.experiments Fitting bp_mlp seed=3407 candidate=5 params={'hidden_size': 64, 'alpha': 0.0001}
+2026-12-29 14:20:18,060 INFO tabular_compare.experiments Selected bp_mlp seed=3407 candidate=4 validation_f1_macro=0.838525
+2026-12-29 14:20:18,262 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=3407 sigma=0.10
+2026-12-29 14:20:18,445 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=3407 sigma=0.25
+2026-12-29 14:20:18,565 INFO tabular_compare.experiments Noise evaluation bp_mlp seed=3407 sigma=0.50
+2026-12-29 14:20:18,907 INFO tabular_compare.experiments Finished status=complete completed=12/12 failed_models=[]

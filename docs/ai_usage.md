@@ -18,7 +18,7 @@
 
 - 数据：下载 UCI 官方 MAGIC 归档、固定并核对 SHA-256、生成 `results/data_audit.json`；
   AI 读到的官方统计没有当成实验结果。
-- 代码：AI 辅助生成脚手架与允许的库方法、测试、文档；`StudentKNN` 仅有占位，AI 未
+- 代码：AI 辅助生成脚手架与允许的库方法、测试、文档；`KNN` 仅有占位，AI 未
   填写核心算法。真实运行发现 SVM 的 `probability=False` 在 sklearn 1.10 产生弃用
   警告后，AI 修改为不显式传该参数并重跑；旧 pilot 保存在被忽略的 `artifacts/`，
   正式使用的结果只来自清理后的运行。

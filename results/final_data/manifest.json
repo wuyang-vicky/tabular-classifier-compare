@@ -1,0 +1,37 @@
+{
+  "run_name": "final_all_models",
+  "scope": "final",
+  "status": "complete",
+  "created_at": "2026-12-29T13:53:54+08:00",
+  "updated_at": "2026-12-29T14:20:18+08:00",
+  "requested_models": [
+    "decision_tree",
+    "knn",
+    "svm",
+    "bp_mlp"
+  ],
+  "enabled_models": [
+    "decision_tree",
+    "knn",
+    "svm",
+    "bp_mlp"
+  ],
+  "missing_from_run": [],
+  "completed_model_seed_runs": [
+    "decision_tree/seed_42",
+    "knn/seed_42",
+    "svm/seed_42",
+    "bp_mlp/seed_42",
+    "decision_tree/seed_2026",
+    "knn/seed_2026",
+    "svm/seed_2026",
+    "bp_mlp/seed_2026",
+    "decision_tree/seed_3407",
+    "knn/seed_3407",
+    "svm/seed_3407",
+    "bp_mlp/seed_3407"
+  ],
+  "failed_models": [],
+  "config_file": "configs\\main.yaml",
+  "finished_at": "2026-12-29T14:20:18+08:00"
+}

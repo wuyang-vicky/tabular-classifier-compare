@@ -14,7 +14,7 @@
 | `data.py` | 官方 ZIP 下载、限定成员解压、SHA-256、真实数据核查、分层划分 |
 | `metrics.py` | 二分类 Macro-F1、ROC-AUC、正类 F1/Precision/Recall、混淆矩阵 |
 | `robustness.py` | 标准化特征上的可复现高斯噪声、绝对性能下降 |
-| `models.py` | 从配置建立决策树、SVM、BP-MLP 与 `StudentKNN`；提取连续分数 |
+| `models.py` | 从配置建立决策树、SVM、BP-MLP 与 `KNN`；提取连续分数 |
 | `knn.py` | **D5 学生本人负责的 KNN 核心；目前只有拒绝运行的接口占位** |
 | `experiments.py` | 逐候选训练/验证选择、冻结测试评估、计时、复用模型做噪声评估、保存证据 |
 | `reporting.py` | 只从真实 JSON 原始记录生成 CSV、Markdown 摘要与 PNG 图 |

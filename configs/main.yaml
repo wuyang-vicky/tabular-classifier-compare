@@ -58,7 +58,7 @@ models:
       - max_depth: null
   knn:
     enabled: true
-    kind: student_knn
+    kind: knn
     fixed:
       metric: euclidean
       weights: uniform

@@ -7,7 +7,7 @@ name = "tabular-classifier-compare"
 version = "0.1.0"
 description = "Reproducible CPU comparison of tree, KNN, SVM and BP-MLP on UCI MAGIC."
 readme = "README.md"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11,<3.16"
 license = { text = "MIT" }
 authors = [{ name = "Course Project Contributors" }]
 dependencies = [
@@ -46,7 +46,7 @@ quote-style = "double"
 addopts = "-ra --strict-markers --strict-config"
 testpaths = ["tests"]
 markers = [
-  "student_contract: checks for the student-written KNN core; skipped while the stub is unfinished",
+  "knn_contract: checks for the KNN core; skipped while the stub is unfinished",
 ]
 
 [tool.coverage.run]

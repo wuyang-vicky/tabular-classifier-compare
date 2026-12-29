@@ -1,0 +1,28 @@
+{
+  "model": "knn",
+  "kind": "knn",
+  "seed": 42,
+  "candidate_index": 4,
+  "params": {
+    "n_neighbors": 3
+  },
+  "started_at": "2026-12-29T13:57:11+08:00",
+  "actual_parameters": {
+    "n_neighbors": 3
+  },
+  "status": "ok",
+  "fit_seconds": 0.014672700000119221,
+  "validation_metrics": {
+    "f1_macro": 0.8045234888525971,
+    "roc_auc": 0.8544779175985557,
+    "f1_positive": 0.8770135515213501,
+    "precision_positive": 0.8321203299369239,
+    "recall_positive": 0.927027027027027,
+    "true_negative": 657,
+    "false_positive": 346,
+    "false_negative": 135,
+    "true_positive": 1715
+  },
+  "training_diagnostics": {},
+  "finished_at": "2026-12-29T13:57:39+08:00"
+}

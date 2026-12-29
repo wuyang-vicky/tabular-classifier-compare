@@ -80,7 +80,7 @@ CPU 为 i7-9750H（6 核 12 线程可见，物理 6）、内存约 16 GB，Windo
 
    ```powershell
    cd tabular-classifier-compare
-   .\.venv\Scripts\python.exe -m pytest tests/student -q
+   .\.venv\Scripts\python.exe -m pytest tests/knn -q
    ```
 
    在占位时是 skipped；实现正确后应 **12 passed、0 skipped**。若失败，先读断言、
@@ -95,13 +95,13 @@ CPU 为 i7-9750H（6 核 12 线程可见，物理 6）、内存约 16 GB，Windo
 ```powershell
 $env:PYTHONUTF8 = "1"
 $env:PYTHONHASHSEED = "0"
-python -m tabular_compare run --config configs/main.yaml --run-name final_all_models
-python -m tabular_compare summarize --run-dir results/final_all_models
+python -m tabular_compare run --config configs/main.yaml --run-name final_data
+python -m tabular_compare summarize --run-dir results/final_data
 ```
 
 不要用 `--models` 子集跑“最终”。三方法实测约 2 分 38 秒，KNN 纯 NumPy 的 6 组×
 3 种子开销视实现而定；预计整个全量可能几分钟量级（这才是当前粗略预算，非结果）。
-检查 `results/final_all_models/manifest.json` 为 `status=complete`、无 failed；
+检查 `results/final_data/manifest.json` 为 `status=complete`、无 failed；
 `summary/results_summary.md` 应有 4 行方法且不再是“阶段性”。如 KNN 实现未完成，
 不改最终清单、不复制库 KNN 结果。
 
@@ -151,8 +151,8 @@ python -m tabular_compare summarize --run-dir results/final_all_models
 
 ## 5. 如果时间只剩约 1 天：务实安排
 
-1. **先 30–60 分钟**：自己实现 KNN，过 `tests/student`。这是唯一阻塞全量结果的代码。
-2. **接着约 5–15 分钟**：跑 `final_all_models`，查看 complete、4 行主表和噪声表；
+1. **先 30–60 分钟**：自己实现 KNN，过 `tests/knn`。这是唯一阻塞全量结果的代码。
+2. **接着约 5–15 分钟**：跑 `final_data`，查看 complete、4 行主表和噪声表；
    保存命令输出与最终图。
 3. **然后 3–5 小时**：写报告原理、设计、分析、失败案例和结论；不要先追求完美排版。
 4. **最后 1–2 小时**：GitHub/PR/CI/tag、Word/PDF、AI 声明、提交核对、答辩演练。

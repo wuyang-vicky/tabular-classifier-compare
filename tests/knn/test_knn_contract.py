@@ -61,9 +61,7 @@ def test_matches_sklearn_reference_for_continuous_euclidean_features(
         metric="euclidean",
         algorithm="brute",
     ).fit(train_scaled, y_train)
-    assert np.array_equal(
-        model.predict(query_scaled), reference.predict(query_scaled)
-    )
+    assert np.array_equal(model.predict(query_scaled), reference.predict(query_scaled))
     assert np.allclose(
         model.predict_proba(query_scaled),
         reference.predict_proba(query_scaled),
@@ -87,9 +85,7 @@ def test_training_row_permutation_does_not_change_predictions_without_ties(
 
 
 @pytest.mark.parametrize("bad_k", [0, -1, 2, 5])
-def test_invalid_k_is_rejected(
-    bad_k: int, require_knn_implementation: None
-) -> None:
+def test_invalid_k_is_rejected(bad_k: int, require_knn_implementation: None) -> None:
     train_x = np.array([[0.0], [1.0], [2.0], [3.0]])
     train_y = np.array([0, 0, 1, 1])
     with pytest.raises(ValueError):
